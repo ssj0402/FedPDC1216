@@ -1,0 +1,15 @@
+{
+  "extends": "cifar100_feature_common.json",
+  "run": {
+    "name": "cifar100_feature_C_online_blend"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "blend"
+    },
+    "online": {
+      "start_round": 20
+    }
+  }
+}

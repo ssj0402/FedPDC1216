@@ -1,0 +1,15 @@
+{
+  "extends": "cifar10_resnet18_B_online_hard.json",
+  "run": {
+    "name": "cifar10_resnet18_O1"
+  },
+  "topology": {
+    "online": {
+      "min_interval": 1,
+      "move_threshold": 0.1,
+      "trigger_fraction": 0.01,
+      "mean_threshold": 0.01,
+      "max_threshold": 0.0
+    }
+  }
+}

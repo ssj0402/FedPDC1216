@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_resnet18_common.json",
+  "run": {
+    "name": "cifar100_resnet18_C_online_blend"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "blend"
+    }
+  }
+}

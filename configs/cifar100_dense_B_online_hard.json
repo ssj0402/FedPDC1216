@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_dense_common.json",
+  "run": {
+    "name": "cifar100_dense_B_online_hard"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

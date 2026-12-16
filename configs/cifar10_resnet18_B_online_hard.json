@@ -1,0 +1,12 @@
+{
+  "extends": "cifar10_resnet18_common.json",
+  "run": {
+    "name": "cifar10_resnet18_B_online_hard"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

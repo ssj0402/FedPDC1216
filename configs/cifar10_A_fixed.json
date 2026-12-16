@@ -1,0 +1,12 @@
+{
+  "extends": "cifar10_common.json",
+  "run": {
+    "name": "cifar10_A_fixed"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

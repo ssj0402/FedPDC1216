@@ -1,0 +1,9 @@
+{
+  "extends": "cifar10_A_fixed.json",
+  "run": {
+    "name": "cifar10_A_nod"
+  },
+  "comm": {
+    "upload_descriptors": false
+  }
+}

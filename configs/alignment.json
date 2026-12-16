@@ -1,0 +1,18 @@
+{
+  "extends": "common.json",
+  "run": {
+    "name": "alignment"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  },
+  "eval": {
+    "rounds": [1]
+  },
+  "checkpoints": {
+    "rounds": [1]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "extends": "cifar100_common.json",
+  "run": {
+    "name": "cifar100_fedccfa"
+  },
+  "algorithm": "fedccfa",
+  "fedccfa": {
+    "rep_epochs": 5,
+    "clf_epochs": 1,
+    "balanced_epochs": 5,
+    "momentum": 0.9,
+    "weight_decay": 0.00001,
+    "batch_size": 64,
+    "rep_lr": 0.01,
+    "clf_lr": 0.1,
+    "p_lr": 0.01,
+    "balanced_clf_lr": 0.1,
+    "lambda": 0.0,
+    "gamma": 20.0,
+    "penalize": "CL",
+    "temperature": 0.1,
+    "eps": 0.1,
+    "oracle": false,
+    "num_classes": 100,
+    "weights": "uniform",
+    "clustered_protos": true
+  }
+}

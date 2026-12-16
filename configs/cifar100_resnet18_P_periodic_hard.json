@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_resnet18_common.json",
+  "run": {
+    "name": "cifar100_resnet18_P_periodic_hard"
+  },
+  "topology": {
+    "policy": "periodic",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

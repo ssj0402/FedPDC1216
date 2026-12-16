@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_resnet18_common.json",
+  "run": {
+    "name": "cifar100_resnet18_A_fixed"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

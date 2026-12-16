@@ -1,0 +1,14 @@
+{
+  "extends": "C_online_blend.json",
+  "run": {
+    "name": "C_online_blend_client"
+  },
+  "topology": {
+    "migration": {
+      "mode": "blend",
+      "blend_weight": 0.5,
+      "blend_rounds": 1,
+      "blend_side": "client"
+    }
+  }
+}

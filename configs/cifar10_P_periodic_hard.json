@@ -1,0 +1,12 @@
+{
+  "extends": "cifar10_common.json",
+  "run": {
+    "name": "cifar10_P_periodic_hard"
+  },
+  "topology": {
+    "policy": "periodic",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

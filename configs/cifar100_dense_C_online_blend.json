@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_dense_common.json",
+  "run": {
+    "name": "cifar100_dense_C_online_blend"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "blend"
+    }
+  }
+}

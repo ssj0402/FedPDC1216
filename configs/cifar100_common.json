@@ -1,0 +1,21 @@
+{
+  "extends": "cifar10_common.json",
+  "run": {
+    "device": "cuda:0"
+  },
+  "manifest": "manifests/cifar100_s9301.json",
+  "protocol": {
+    "num_groups": 10,
+    "dataset": {
+      "name": "cifar100",
+      "root": "/srv/workspace/gve/GVE/s50060342/FedPDC/data",
+      "download": false,
+      "num_classes": 100
+    }
+  },
+  "topology": {
+    "accept": {
+      "max_clusters": 20
+    }
+  }
+}

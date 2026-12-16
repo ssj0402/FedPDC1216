@@ -1,0 +1,40 @@
+{
+  "extends": "common.json",
+  "run": {
+    "device": "cuda:0"
+  },
+  "manifest": "manifests/cifar10_s9301.json",
+  "protocol": {
+    "seed": 9301,
+    "rounds": 60,
+    "num_clients": 100,
+    "participants_per_round": 20,
+    "shard_size": 300,
+    "num_groups": 4,
+    "drift_rounds": [20, 40],
+    "drift_clients_per_round": 10,
+    "eval_clients": 20,
+    "eval_samples_per_client": 200,
+    "dataset": {
+      "name": "cifar10",
+      "root": "/srv/workspace/gve/GVE/s50060342/PACFL_ch5_final_unified_with_fashion_20261020/data",
+      "download": false,
+      "num_classes": 10
+    }
+  },
+  "train": {
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 0.02,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "seed": 9301
+  },
+  "eval": {
+    "rounds": [1, 10, 20, 30, 40, 50, 60],
+    "batch_size": 256
+  },
+  "checkpoints": {
+    "rounds": [1, 30, 60]
+  }
+}

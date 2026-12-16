@@ -1,0 +1,15 @@
+{
+  "extends": "cifar100_feature_common.json",
+  "run": {
+    "name": "cifar100_feature_B_online_hard"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "hard"
+    },
+    "online": {
+      "start_round": 20
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "common.json",
+  "run": {
+    "name": "A_fixed"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "common.json",
+  "run": {
+    "name": "P_periodic_hard"
+  },
+  "topology": {
+    "policy": "periodic",
+    "period": 10,
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

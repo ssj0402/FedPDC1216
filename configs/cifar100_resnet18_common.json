@@ -1,0 +1,16 @@
+{
+  "extends": "cifar100_common.json",
+  "manifest": "manifests/cifar100_s9301.json",
+  "model": {
+    "arch": "resnet18_gn",
+    "width": 64
+  },
+  "train": {
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "seed": 9301
+  }
+}

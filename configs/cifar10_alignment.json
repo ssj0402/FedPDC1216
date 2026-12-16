@@ -1,0 +1,18 @@
+{
+  "extends": "cifar10_common.json",
+  "run": {
+    "name": "cifar10_alignment"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  },
+  "eval": {
+    "rounds": [1]
+  },
+  "checkpoints": {
+    "rounds": [1]
+  }
+}

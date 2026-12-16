@@ -1,0 +1,12 @@
+{
+  "extends": "common.json",
+  "run": {
+    "name": "B_online_hard"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "extends": "common.json",
+  "run": {
+    "name": "C_online_blend"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "blend",
+      "blend_weight": 0.5,
+      "blend_rounds": 1,
+      "blend_side": "server"
+    }
+  }
+}

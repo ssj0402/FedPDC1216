@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+runs/*
+!runs/.gitkeep
+data/
+third_party/FedCCFA/.git/
+third_party/FedCCFA/data
+third_party/FedCCFA/log/
+third_party/FedCCFA/runs/
+**/__pycache__/
+*.pt
+*.pth

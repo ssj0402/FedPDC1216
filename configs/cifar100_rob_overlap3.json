@@ -1,0 +1,11 @@
+{
+  "extends": "cifar100_O1.json",
+  "run": {
+    "name": "cifar100_rob_overlap3"
+  },
+  "topology": {
+    "alignment": {
+      "min_overlap": 3
+    }
+  }
+}

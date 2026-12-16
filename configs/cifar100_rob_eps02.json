@@ -1,0 +1,13 @@
+{
+  "extends": "cifar100_O1.json",
+  "run": {
+    "name": "cifar100_rob_eps02"
+  },
+  "topology": {
+    "dbscan": {
+      "eps": 0.2,
+      "min_samples": 3,
+      "metric": "euclidean"
+    }
+  }
+}

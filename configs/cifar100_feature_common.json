@@ -1,0 +1,23 @@
+{
+  "extends": "cifar100_common.json",
+  "descriptor": {
+    "enabled": true,
+    "type": "feature",
+    "init_type": "label_hist",
+    "timing": "pre_update"
+  },
+  "topology": {
+    "dbscan": {
+      "eps": 0.2,
+      "min_samples": 3,
+      "metric": "euclidean"
+    },
+    "online": {
+      "min_interval": 3,
+      "move_threshold": 0.3,
+      "trigger_fraction": 0.05,
+      "mean_threshold": 0.05,
+      "max_threshold": 0.0
+    }
+  }
+}

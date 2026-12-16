@@ -1,0 +1,23 @@
+{
+  "extends": "cifar100_common.json",
+  "descriptor": {
+    "enabled": false,
+    "type": "label_hist",
+    "timing": "pre_update"
+  },
+  "comm": {
+    "upload_descriptors": false
+  },
+  "topology": {
+    "policy": "fixed",
+    "initial": {
+      "mode": "global"
+    },
+    "migration": {
+      "mode": "hard"
+    }
+  },
+  "run": {
+    "name": "cifar100_fedavg"
+  }
+}

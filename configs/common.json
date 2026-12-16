@@ -1,0 +1,100 @@
+{
+  "run": {
+    "seed": 9301,
+    "device": "cpu",
+    "output_root": "runs"
+  },
+  "manifest": "manifests/synthetic_s9301.json",
+  "protocol": {
+    "seed": 9301,
+    "rounds": 60,
+    "num_clients": 40,
+    "participants_per_round": 12,
+    "shard_size": 200,
+    "num_groups": 4,
+    "drift_rounds": [20, 40],
+    "drift_clients_per_round": 8,
+    "eval_clients": 16,
+    "eval_samples_per_client": 50,
+    "dataset": {
+      "name": "synthetic",
+      "seed": 9301,
+      "num_classes": 10,
+      "num_train": 12000,
+      "num_test": 4000,
+      "channels": 3,
+      "height": 16,
+      "width": 16,
+      "noise": 1.2,
+      "separation": 2.5
+    }
+  },
+  "train": {
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 0.05,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "seed": 9301
+  },
+  "descriptor": {
+    "enabled": true,
+    "type": "label_hist",
+    "timing": "pre_update"
+  },
+  "comm": {
+    "download_keys": ["backbone", "head"],
+    "upload_keys": ["backbone", "head"],
+    "upload_descriptors": true,
+    "share_backbone": false
+  },
+  "topology": {
+    "policy": "fixed",
+    "period": 10,
+    "online": {
+      "min_interval": 3,
+      "move_threshold": 0.25,
+      "trigger_fraction": 0.05,
+      "mean_threshold": 0.03,
+      "fallback_single_cluster": false
+    },
+    "dbscan": {
+      "eps": 0.3,
+      "min_samples": 3,
+      "metric": "euclidean"
+    },
+    "stale_after": 6,
+    "noise": "assign_nearest",
+    "accept": {
+      "min_clusters": 1,
+      "max_clusters": 8,
+      "min_cluster_size": 2
+    },
+    "alignment": {
+      "min_overlap": 1
+    },
+    "migration": {
+      "mode": "hard",
+      "blend_weight": 0.5,
+      "blend_rounds": 1,
+      "blend_side": "server",
+      "paper": {
+        "confidence_floor": 0.2,
+        "min_weight": 0.1
+      }
+    },
+    "initial": {
+      "fallback_single_cluster": true
+    }
+  },
+  "eval": {
+    "rounds": [1, 10, 20, 30, 40, 50, 60],
+    "batch_size": 256
+  },
+  "checkpoints": {
+    "rounds": [1, 30, 60]
+  },
+  "logging": {
+    "per_client": true
+  }
+}

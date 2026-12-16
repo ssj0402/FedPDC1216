@@ -1,0 +1,15 @@
+{
+  "extends": "cifar10_B_online_hard.json",
+  "run": {
+    "name": "cifar10_O2"
+  },
+  "topology": {
+    "online": {
+      "min_interval": 1,
+      "move_threshold": 0.2,
+      "trigger_fraction": 0.03,
+      "mean_threshold": 0.02,
+      "max_threshold": 0.0
+    }
+  }
+}

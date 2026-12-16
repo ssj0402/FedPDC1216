@@ -1,0 +1,12 @@
+{
+  "extends": "cifar100_dense_common.json",
+  "run": {
+    "name": "cifar100_dense_A_fixed"
+  },
+  "topology": {
+    "policy": "fixed",
+    "migration": {
+      "mode": "hard"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "cifar10_common.json",
+  "run": {
+    "name": "cifar10_C_online_blend"
+  },
+  "topology": {
+    "policy": "online",
+    "migration": {
+      "mode": "blend"
+    }
+  }
+}
